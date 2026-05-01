@@ -13,13 +13,13 @@ This project analyzes motor vehicle collision data using Python to identify patt
 * Matplotlib
 * Jupyter Notebook
 ## 📁 Dataset Used
-
+[Motor Vehicle Collision Dataset](https://drive.google.com/file/d/1yUq-5kPmmO5zSoyMlAmfzjSJiinRjNzc/view?usp=sharing)
 ## 🧹 Data Cleaning Steps
-
 * Handled missing values
 * Removed irrelevant columns
 * Standardized column formats
 * Filtered inconsistent data
+  
 ## 📊 Exploratory Data Analysis
 
 The dataset was analyzed to uncover patterns such as:
