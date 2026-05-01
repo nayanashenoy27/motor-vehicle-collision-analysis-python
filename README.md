@@ -20,13 +20,10 @@ This project analyzes motor vehicle collision data using Python to identify patt
 * Standardized column formats
 * Filtered inconsistent data
   
-## 📊 Exploratory Data Analysis
+## 📊 EDA Analysis
 
-The dataset was analyzed to uncover patterns such as:
+- 📓 [View Full Exploratory Data Analysis (Jupyter Notebook)](https://github.com/nayanashenoy27/motor-vehicle-collision-analysis-python/blob/main/MOTOR_VEHICLE_COLLISION%20REPORT.ipynb)
 
-* Accidents by borough/location
-* Trends in accidents over time
-* Frequency of contributing factors
 ## 📈 Visualizations
 
 ### ⏱️ Time Trend Analysis
